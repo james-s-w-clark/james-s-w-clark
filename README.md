@@ -1,16 +1,20 @@
 ### Hi there, I'm James 👋
 
-- 💼 I’m currently working as a Software Engineer at [Disney+](https://www.disneyplus.com/en-gb) in Manchester, UK. Some things I've been working on:
-  -  Internal experimentation programme, using Functional Programming — written with Scala, ZIO, Doobie, Caliban, etc.
-  -  GitHub Actions for CI/CD, previews, and automated checks
-  -  Static sites (Hugo, Docusaurus) for runbooks & documentation
-- ⚡ Fun fact: 我会说一点中文，每天还在学一点！(still learning a little Chinese every day!)
-- 📣 *Check out my ["Digital Garden" blog](https://james-s-w-clark.github.io/garden/)*
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/james-sw-clark/)
+我会说一点中文，每天还在学一点！(Still learning a little Mandarin every day.)
 
-## Here's my favourite personal projects I've worked on:
+## Language learning & experimentation
 
-- 📚 [A website powered by Spring & Kotlin that turns your stories into language learning "Graded Reader books"](https://github.com/james-s-w-clark/gradedReaderBuilderServer)
-- 🗃️ [A Java CLI tool for generating Anki/Memrise/Pleco flashcards for Chinese study - recently refactored with a few JDK 14 features](https://github.com/danielt998/HanziToAnki)
-- 📶 [Turn your phone into a hotspot automatically with PowerShell - great when you have ethernet but no Wi-Fi!](https://github.com/james-s-w-clark/winDroid_usbTether)
-- 🔢 [A little game written with WinForms C# to practice your mental hexadecimal->decimal maths](https://github.com/james-s-w-clark/typeFall)
+- 📚 **[Graded Reader Builder](https://github.com/james-s-w-clark/gradedReaderBuilder)** ([live app](https://james-s-w-clark.github.io/gradedReaderBuilder/)) — Browser-only Typst-WASM app that turns stories (or your Anki deck + an AI prompt) into print-ready A5 PDF graded readers with automatic per-page vocab footers.
+- ⚡ **[ThunderCards](https://github.com/james-s-w-clark/thundercards-audio)** ([live app](https://james-s-w-clark.github.io/thundercards-audio/)) — *Flashcards that you hear first*: eyes-free Mandarin audio recall drills controlled by Bluetooth headphone swipes.
+- 🗃️ **[HanziToAnki](https://github.com/danielt998/HanziToAnki)** *(contributor)* — Generate Anki, Pleco, and Memrise flashcards from Chinese articles, lyrics, or chat logs.
+- 🧩 **[Radical Chinese (部首魔法)](https://github.com/james-s-w-clark/radical-chinese)** ([live app](https://james-s-w-clark.github.io/radical-chinese/)) — Interactive game exploring Chinese radical composition and phono-semantic character blueprints.
+- 🎵 **[L2 Lyrics](https://github.com/james-s-w-clark/l2-lyrics)** — Keep your favourite foreign-language songs in one place with custom study notes and translations.
+- 🇫🇷 **[HackingFrench](https://github.com/james-s-w-clark/HackingFrench)** — Exploring how well a beginner can do at GCSE French using a handful of simple logic rules.
+
+## Other musings & little tools
+
+- 🌱 **[Digital Garden](https://james-s-w-clark.github.io/)** — Personal notes, writeups, and experiments.
+- 🪝 **[gummy-hooks](https://github.com/james-s-w-clark/gummy-hooks)** — Interactive Git hook workflows built with `gum`.
+- 📄 **[docoides](https://github.com/james-s-w-clark/docoides)** — Markdown preprocessor that lifts real atomic tests into docs so examples stay accurate.
+- 🔢 **[typeFall](https://github.com/james-s-w-clark/typeFall)** — Little C# game for practicing mental hexadecimal-to-decimal maths.
+- 📶 **[winDroid_usbTether](https://github.com/james-s-w-clark/winDroid_usbTether)** — Share your phone's Wi-Fi connection with a desktop over USB using PowerShell.
