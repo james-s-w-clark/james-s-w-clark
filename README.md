@@ -9,6 +9,7 @@
 - 🗃️ **[HanziToAnki](https://github.com/danielt998/HanziToAnki)** *(contributor)* — Generate Anki, Pleco, and Memrise flashcards from Chinese articles, lyrics, or chat logs.
 - 🧩 **[Radical Chinese (部首魔法)](https://github.com/james-s-w-clark/radical-chinese)** ([live app](https://james-s-w-clark.github.io/radical-chinese/)) — Interactive game exploring Chinese radical composition and phono-semantic character blueprints.
 - 🎵 **[L2 Lyrics](https://github.com/james-s-w-clark/l2-lyrics)** — Keep your favourite foreign-language songs in one place with custom study notes and translations.
+- ⌨️ **[espanso-translate-generator](https://github.com/james-s-w-clark/espanso-translate-generator)** — Go generator that turns bi-directional dictionaries into Espanso text-expansion configs for quick inline translation while typing.
 - 🇫🇷 **[HackingFrench](https://github.com/james-s-w-clark/HackingFrench)** — Exploring how well a beginner can do at GCSE French using a handful of simple logic rules.
 
 ## Other musings & little tools
